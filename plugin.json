@@ -1,0 +1,11 @@
+{
+  "name": "Full Suspend Animation",
+  "author": "Full Suspend Animation contributors",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["suspend", "animation", "sleep"],
+    "description": "Delays sleep until your suspend animation has finished playing.",
+    "image": ""
+  }
+}
