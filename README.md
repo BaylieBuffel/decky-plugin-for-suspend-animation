@@ -1,0 +1,1 @@
+# decky-plugin-for-suspend-animation
